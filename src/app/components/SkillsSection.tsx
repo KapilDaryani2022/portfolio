@@ -10,7 +10,7 @@ import VueImage from "../../../public/images/vue.svg";
 import ReduxImage from "../../../public/images/redux.svg";
 import ShopifyImage from "../../../public/images/shopify.svg";
 import JsImage from "../../../public/images/javascript.svg";
-// import JqueryImage from "../../../public/images/jquery.svg";
+import JqueryImage from "../../../public/images/jquery.svg";
 import TailwindImage from "../../../public/images/tailwind.svg";
 import CssImage from "../../../public/images/css.svg";
 import TsImage from "../../../public/images/ts.svg";
@@ -40,6 +40,10 @@ const skills: Skill[] = [
   {
     title: "Redux",
     image: ReduxImage,
+  },
+  {
+    title: "JQuery",
+    image: JqueryImage,
   },
   {
     title: "JavaScript",
