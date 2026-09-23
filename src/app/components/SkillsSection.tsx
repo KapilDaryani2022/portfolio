@@ -42,10 +42,6 @@ const skills: Skill[] = [
     image: ReduxImage,
   },
   {
-    title: "Shopify",
-    image: ShopifyImage,
-  },
-  {
     title: "JavaScript",
     image: JsImage,
   },
