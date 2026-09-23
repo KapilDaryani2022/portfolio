@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://kapildaryani.in"),
   title: "Kapil Daryani | Frontend Engineer",
-  description: "Kapil Daryani is a Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, SEO, responsive UI development, performance optimization, and modern web applications. Explore projects, experience, and skills.",
+  description: "Kapil Daryani is a Frontend Engineer with 4.5+ years of experience building AI-powered products in React.js, Next.js, React Native, and TypeScript. Specializes in performance optimization, SEO, and production-grade mobile and web applications. Explore projects, experience, and skills.",
   keywords: [
     "Kapil Daryani",
     "Frontend Engineer",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Kapil Daryani | Frontend Engineer",
-    description: "Kapil Daryani is a Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, SEO, responsive UI development, performance optimization, and modern web applications. Explore projects, experience, and skills.",
+    description: "Kapil Daryani is a Frontend Engineer with 4.5+ years of experience building AI-powered products in React.js, Next.js, React Native, and TypeScript. Specializes in performance optimization, SEO, and production-grade mobile and web applications. Explore projects, experience, and skills.",
     url: "https://kapildaryani.in",
     siteName: "Kapil Daryani Portfolio",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Kapil Daryani | Frontend Engineer",
-    description: "Kapil Daryani is a Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, SEO, responsive UI development, performance optimization, and modern web applications. Explore projects, experience, and skills.",
+    description: "Kapil Daryani is a Frontend Engineer with 4.5+ years of experience building AI-powered products in React.js, Next.js, React Native, and TypeScript. Specializes in performance optimization, SEO, and production-grade mobile and web applications. Explore projects, experience, and skills.",
   },
   creator: "Kapil Daryani",
   publisher: "Kapil Daryani",

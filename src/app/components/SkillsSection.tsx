@@ -10,7 +10,7 @@ import VueImage from "../../../public/images/vue.svg";
 import ReduxImage from "../../../public/images/redux.svg";
 import ShopifyImage from "../../../public/images/shopify.svg";
 import JsImage from "../../../public/images/javascript.svg";
-import JqueryImage from "../../../public/images/jquery.svg";
+// import JqueryImage from "../../../public/images/jquery.svg";
 import TailwindImage from "../../../public/images/tailwind.svg";
 import CssImage from "../../../public/images/css.svg";
 import TsImage from "../../../public/images/ts.svg";
@@ -30,8 +30,8 @@ const skills: Skill[] = [
     image: ReactImage,
   },
   {
-    title: "WordPress",
-    image: WordpressImage,
+    title: "TypeScript",
+    image: TsImage,
   },
   {
     title: "Vue",
@@ -50,8 +50,8 @@ const skills: Skill[] = [
     image: JsImage,
   },
   {
-    title: "jQuery",
-    image: JqueryImage,
+    title: "React Native",
+    image: ReactImage,
   },
   {
     title: "Tailwind CSS",
@@ -62,8 +62,8 @@ const skills: Skill[] = [
     image: CssImage,
   },
   {
-    title: "TypeScript",
-    image: TsImage,
+    title: "WordPress",
+    image: WordpressImage,
   },
 ];
 
