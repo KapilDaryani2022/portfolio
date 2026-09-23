@@ -33,7 +33,7 @@ const projects: Project[] = [
   {
     title: "TTA",
     tech: "Console, Chatbot, AI, NextJs",
-    href: "https://moneyearnings.in/",
+    href: "https://talktoagent.com/",
     image: ProjectImage3,
     side: "right",
   },

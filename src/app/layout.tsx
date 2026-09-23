@@ -10,7 +10,7 @@ import Script from "next/script";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kapildaryani.com"),
+  metadataBase: new URL("https://kapildaryani.in"),
   title: "Kapil Daryani | Frontend Engineer",
   description: "Kapil Daryani is a Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, SEO, responsive UI development, performance optimization, and modern web applications. Explore projects, experience, and skills.",
   keywords: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kapil Daryani | Frontend Engineer",
     description: "Kapil Daryani is a Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, SEO, responsive UI development, performance optimization, and modern web applications. Explore projects, experience, and skills.",
-    url: "https://kapildaryani.com",
+    url: "https://kapildaryani.in",
     siteName: "Kapil Daryani Portfolio",
     type: "website",
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Kapil Daryani",
-      url: "https://kapildaryani.com",
+      url: "https://kapildaryani.in",
     },
   ],
 };
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Kapil Daryani",
-    url: "https://kapildaryani.com",
-    image: "https://kapildaryani.com/images/kapil-daryani.jpg",
+    url: "https://kapildaryani.in",
+    image: "https://kapildaryani.in/images/kapil-daryani.jpg",
     jobTitle: "Frontend Engineer",
     description:
       "Frontend Engineer specializing in React.js, Next.js, React Native, TypeScript, and modern web development.",

@@ -118,10 +118,10 @@ export default function Home() {
         <div className="container">
           <h2>About Me</h2>
           <div className="flex">
-           <div className="">
-              <p>Hey there! I'm Kapil Daryani, a web and mobile app developer with a passion for turning ideas into digital reality. My coding journey started with the classic trio of HTML, CSS, and JavaScript, quickly moved into modern frameworks. These days, I'm diving deeper into <span>React, Vue, Next, React Native</span>, and the amazing ecosystem around them — especially <span>API integrations, state management, and building pixel-perfect UIs.</span></p>
-              <p>The web is a constantly evolving playground, and I'm all in! I love the challenge of learning new things and using that knowledge to create amazing websites that look great and work flawlessly on any device.</p>
-              <p>Ready to see what I can do? Check out my <a href="#projects">projects!</a></p>
+            <div className="">
+              <p>Hey there! I'm Kapil Daryani, a <span>Frontend Engineer with 4.5+ years</span> building production web and mobile applications. I specialize in <span>React.js, Next.js and React Native</span>, and I've spent the last couple of years focused on AI-powered products — most recently an embeddable website chatbot platform and a cross-platform AI shopping app live on the App Store and Google Play.</p>
+              <p>I care about clean architecture, performance, and shipping things that hold up in production — not just demos. I've also led frontend delivery on client projects and mentored junior developers along the way.</p>
+              <p>Take a look at my <a href="#projects">projects</a> to see what that looks like in practice.</p>
             </div>
             <div>
               <div className="image-div">
@@ -144,8 +144,7 @@ export default function Home() {
                 Let's Get <span className="break">In Touch</span>
               </h2>
               <p>
-                My inbox is always open for chats about web development, project
-                ideas, or just to say hi. I’ll try my best to get back to you!
+                  My inbox is always open for chats about web development, product ideas, or just to say hi. I'll try my best to get back to you!
               </p>
               <div className="flex btns">
                 <a
