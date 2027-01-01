@@ -1,50 +1,9 @@
 "use client";
 import Image, { StaticImageData } from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-import ProjectImage from "../../../public/images/octet-journal.webp";
-import ProjectImage2 from "../../../public/images/worklab.png";
-import ProjectImage3 from "../../../public/images/talktoagent.webp";
-import ProjectImage4 from "../../../public/images/ninee.jpg";
-
-type Project = {
-  title: string;
-  tech: string;
-  href: string;
-  image: StaticImageData;
-  side: "left" | "right";
-};
-
-const projects: Project[] = [
-  {
-    title: "OCTET",
-    tech: "Gatsby, GraphQl, ReactJs, SEO",
-    href: "https://octet.design/",
-    image: ProjectImage,
-    side: "right",
-  },
-  {
-    title: "WORKLAB",
-    tech: "NextJs, Frontend, Animations",
-    href: "https://worklab.ae/",
-    image: ProjectImage2,
-    side: "left",
-  },
-  {
-    title: "TTA",
-    tech: "Console, Chatbot, AI, NextJs",
-    href: "https://talktoagent.com/",
-    image: ProjectImage3,
-    side: "right",
-  },
-   {
-    title: "NINEE",
-    tech: "App Development, NextJs, Android, IOS, Chatbot",
-    href: "https://www.ninee.ai/",
-    image: ProjectImage4,
-    side: "left",
-  },
-];
+import { projects } from "../data/projects";
 
 export default function ProjectsSection() {
   return (
@@ -56,11 +15,11 @@ export default function ProjectsSection() {
 
         {projects.map((project, index) => (
           <div
-            key={project.title}
+            key={project.slug}
             className={`projects-row ${index % 2 !== 0 ? "even" : ""}`}
           >
             <div className="project-content">
-              <h3>{project.title}</h3>
+              <h3>{project.name}</h3>
               <p>{project.tech}</p>
 
               <a
@@ -76,11 +35,15 @@ export default function ProjectsSection() {
             <ProjectFoldImage
               href={project.href}
               src={project.image}
-              alt={project.title}
-              side={project.side}
+              alt={project.name}
+              side={index % 2 === 0 ? "right" : "left"}
             />
           </div>
         ))}
+
+        <Link href="/projects" className="main-btn view-all-btn">
+          View all projects
+        </Link>
       </div>
     </section>
   );
