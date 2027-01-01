@@ -57,7 +57,7 @@ export const projects: Project[] = [
     usefulness:
       "Makes a memorable first impression for visitors while staying fast and easy to use on every screen size.",
     stack: ["Next.js", "React.js", "SCSS", "Animations"],
-    href: "https://worklab.ae/",
+    href: "https://worklab.vercel.app/",
     image: WorklabImage,
   },
   {
