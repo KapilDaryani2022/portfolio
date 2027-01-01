@@ -32,6 +32,8 @@ export const tools: Tool[] = [
     ],
     forWho:
       "Anyone who wants a quick way to track daily spending, or a shopkeeper keeping tabs on customer credit (udhaar).",
+    // Served by the separate Khata project (see next.config.mjs).
+    href: process.env.KHATA_URL ? "/tools/khata" : undefined,
   },
   {
     slug: "stock-average",
